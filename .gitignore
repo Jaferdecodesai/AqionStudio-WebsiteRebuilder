@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+.reference/
+data/clients/*/uploads/
+generated/clients/*/dist/
+*.log

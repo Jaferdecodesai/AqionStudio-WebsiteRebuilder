@@ -1,0 +1,7 @@
+{
+  "technical_services": ["Hero", "Core Services", "Company", "Industries Served", "Project Gallery", "Work Process", "Service Areas", "Quote CTA"],
+  "legal": ["Hero", "Practice Areas", "About Firm", "Leadership", "Expertise", "Testimonials", "FAQ", "Consultation CTA"],
+  "business_setup": ["Hero", "Setup Services", "Mainland / Free Zone / Offshore", "Process", "Jurisdictions", "Packages", "FAQ", "Consultation CTA"],
+  "education": ["Hero", "Programs", "Learning Experience", "Faculty", "Facilities", "Accreditations", "Outcomes", "Admissions CTA"],
+  "real_estate": ["Hero", "Featured Properties", "Buy / Rent / Sell", "Communities", "Property Types", "Agents", "Gallery", "Lead Form"]
+}

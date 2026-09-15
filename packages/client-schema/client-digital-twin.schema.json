@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aqionlabs.ai/schemas/client-digital-twin.json",
+  "title": "AqionWebStudio Client Digital Twin",
+  "type": "object",
+  "required": ["identity", "business", "services", "locations", "contacts", "sources", "conflicts", "confidence", "missingInformation"],
+  "properties": {
+    "identity": { "type": "object" },
+    "business": { "type": "object" },
+    "services": { "type": "array" },
+    "locations": { "type": "array" },
+    "contacts": { "type": "object" },
+    "team": { "type": "array" },
+    "projects": { "type": "array" },
+    "testimonials": { "type": "array" },
+    "sources": { "type": "array" },
+    "conflicts": { "type": "array" },
+    "confidence": { "type": "object" },
+    "missingInformation": { "type": "array" }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "product": "AqionWebStudio",
+  "direction": "editorial local-first creative workspace",
+  "tokens": {
+    "background": "#F4F0E8",
+    "surface": "#FFFDF8",
+    "ink": "#1B1D19",
+    "muted": "#6E7069",
+    "line": "#DCD7CC",
+    "primary": "#1D3B2A",
+    "accent": "#D9FF57",
+    "display": "DM Serif Display",
+    "body": "Manrope",
+    "mono": "Roboto Mono"
+  },
+  "decisions": [
+    "Use large project previews rather than a spreadsheet table.",
+    "Keep research provenance and missing-data states visible.",
+    "Use 3D only in a generated client site when the industry and performance budget justify it.",
+    "Recompose the studio for touch on narrow screens."
+  ]
+}
