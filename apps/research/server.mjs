@@ -7,6 +7,26 @@ import { ClientResearchOrchestrator } from '../../packages/research/ClientResear
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const clientsDir = path.join(root, 'data', 'clients');
+
+// Optional repo-root .env. Existing process environment wins, so a shell
+// export or CI variable is never replaced by the file.
+try {
+  const text = await readFile(path.join(root, '.env'), 'utf8');
+  for (const line of text.split('\n')) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const eq = trimmed.indexOf('=');
+    if (eq <= 0) continue;
+    const key = trimmed.slice(0, eq).trim();
+    if (!/^[A-Za-z_][A-Za-z0-9_]*$/.test(key) || process.env[key] !== undefined) continue;
+    let value = trimmed.slice(eq + 1).trim();
+    if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) value = value.slice(1, -1);
+    process.env[key] = value;
+  }
+} catch (error) {
+  if (error?.code !== 'ENOENT') throw error;
+}
+
 const app = express(); app.use(express.json({ limit: '20mb' }));
 await mkdir(clientsDir, { recursive: true });
 

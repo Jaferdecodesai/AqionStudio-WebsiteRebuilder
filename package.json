@@ -1,6 +1,22 @@
 {
   "name": "aqion-web-studio",
   "version": "0.1.0",
+  "description": "Local-first studio that researches a service business and builds a reviewable website from a client digital twin.",
+  "author": "Mohammed Jafer <jaferm@aqionlabs.com> (https://aqionlabs.ai)",
+  "homepage": "https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder.git"
+  },
+  "keywords": [
+    "website-builder",
+    "local-first",
+    "digital-twin",
+    "service-business",
+    "react",
+    "vite",
+    "firecrawl"
+  ],
   "private": true,
   "type": "module",
   "scripts": {

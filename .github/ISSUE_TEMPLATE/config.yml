@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: mailto:jaferm@aqionlabs.com
+    about: Report a vulnerability privately to jaferm@aqionlabs.com. Please do not open a public issue. See SECURITY.md.
