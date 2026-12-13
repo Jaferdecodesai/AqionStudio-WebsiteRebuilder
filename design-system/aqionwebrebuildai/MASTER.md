@@ -6,7 +6,7 @@
 
 ---
 
-**Project:** AqionWebStudio
+**Project:** Aqion WebRebuild AI
 **Generated:** 2026-09-16 00:28:29
 **Category:** Creative Agency
 

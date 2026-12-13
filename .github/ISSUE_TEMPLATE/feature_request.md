@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest a capability for AqionWebStudio
+about: Suggest a capability for Aqion WebRebuild AI
 title: ""
 labels: enhancement
 assignees: ""

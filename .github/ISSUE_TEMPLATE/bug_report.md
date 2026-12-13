@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report something AqionWebStudio does that does not match its behaviour
+about: Report something Aqion WebRebuild AI does that does not match its behaviour
 title: ""
 labels: bug
 assignees: ""

@@ -1,12 +1,12 @@
-# Contributing to AqionWebStudio
+# Contributing to Aqion WebRebuild AI
 
-Thanks for helping improve AqionWebStudio. This project is a local studio for researching a service business and previewing a site from a client digital twin. Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before you take part.
+Thanks for helping improve Aqion WebRebuild AI. This project is a local studio for researching a service business and previewing a site from a client digital twin. Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before you take part.
 
 Built by Mohammed Jafer at AqionLabs (https://aqionlabs.ai).
 
 ## Report a bug
 
-Open a [bug report](https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder/issues/new?template=bug_report.md). Include:
+Open a [bug report](https://github.com/Jaferdecodesai/AqionWebRebuildAI/issues/new?template=bug_report.md). Include:
 
 - What you expected and what happened
 - The Node.js version (`node -v`) and your operating system
@@ -17,15 +17,15 @@ Do not paste secrets, client uploads, or research output from a real customer. I
 
 ## Suggest a feature
 
-Open a [feature request](https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder/issues/new?template=feature_request.md). Describe the job the studio should do, and how you would know it works. The sidebar items marked Soon, queued map and social sources, and the unused ScrapeGraph extract call are known gaps. A feature request is still welcome if you want to take one of them on.
+Open a [feature request](https://github.com/Jaferdecodesai/AqionWebRebuildAI/issues/new?template=feature_request.md). Describe the job the studio should do, and how you would know it works. The sidebar items marked Soon, queued map and social sources, and the unused ScrapeGraph extract call are known gaps. A feature request is still welcome if you want to take one of them on.
 
 ## Set up a development environment
 
 Requirements: Node.js 20.19+ or 22+, and npm.
 
 ```bash
-git clone https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder.git
-cd AqionStudio-WebsiteRebuilder
+git clone https://github.com/Jaferdecodesai/AqionWebRebuildAI.git
+cd AqionWebRebuildAI
 npm install
 cp .env.example .env
 npm run dev

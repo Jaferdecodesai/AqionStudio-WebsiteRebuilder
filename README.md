@@ -1,12 +1,12 @@
-# AqionWebStudio
+# Aqion WebRebuild AI
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A local-first studio that turns what you know about a service business into a reviewable client profile and a preview website.
+Open Source local-first studio that turns what you know about a service business into a reviewable client profile and a preview website.
 
 ## Overview
 
-Service businesses often have a name, a city, a phone number, an old website, and a folder of photos, and no single place that holds the facts a new site should use. AqionWebStudio keeps that work on your machine. You enter the business, optionally research its official website, review a client digital twin (every kept fact has a source and a confidence value), pick a design direction, and preview a one-page site. Projects that are not the built-in sample are written under `data/clients/`.
+Service businesses often have a name, a city, a phone number, an old website, and a folder of photos, and no single place that holds the facts a new site should use. Aqion WebRebuild AI keeps that work on your machine. You enter the business, optionally research its official website, review a client digital twin (every kept fact has a source and a confidence value), pick a design direction, and preview a one-page site. Projects that are not the built-in sample are written under `data/clients/`.
 
 The studio does not invent missing services, testimonials, or map and social profiles. If a source is absent or an adapter is down, the field stays empty or queued.
 
@@ -48,7 +48,7 @@ flowchart LR
 
 `packages/client-schema` holds a JSON Schema for the digital twin. `packages/industry-engine/section-plans.json` lists section orders for five industries. The studio itself uses the nine-industry map in `apps/studio/src/lib/project.ts`.
 
-`AQION_DESIGN_SYSTEM.md` and `.21st/` describe the studio UI that `apps/studio/src/styles.css` implements: bone paper, ink, green, lime, DM Serif Display, and Manrope. `design-system/aqionwebstudio/MASTER.md` is a separate generated note and is not what the stylesheet uses.
+`AQION_DESIGN_SYSTEM.md` and `.21st/` describe the studio UI that `apps/studio/src/styles.css` implements: bone paper, ink, green, lime, DM Serif Display, and Manrope. `design-system/aqionwebrebuildai/MASTER.md` is a separate generated note and is not what the stylesheet uses.
 
 ## Prerequisites
 
@@ -61,8 +61,8 @@ No database is required. Firecrawl and ScrapeGraphAI are optional.
 ## Local install and setup
 
 ```bash
-git clone https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder.git
-cd AqionStudio-WebsiteRebuilder
+git clone https://github.com/Jaferdecodesai/AqionWebRebuildAI.git
+cd AqionWebRebuildAI
 npm install
 cp .env.example .env
 npm run dev
@@ -151,7 +151,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please read [CODE_OF_CONDUCT.md](CODE_OF
 
 ## License
 
-AqionWebStudio is released under the [MIT License](LICENSE). It is maintained by AqionLabs (https://aqionlabs.ai).
+Aqion WebRebuild AI is released under the [MIT License](LICENSE). It is maintained by AqionLabs (https://aqionlabs.ai).
 
 Bundled third-party assets keep their own licenses (for example CC BY music credits, fonts). This repository does not ship audio. The studio loads DM Serif Display, Manrope, and Roboto Mono from Google Fonts, and those font licenses stay with their authors.
 

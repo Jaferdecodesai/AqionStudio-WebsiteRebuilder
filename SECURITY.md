@@ -17,7 +17,7 @@ You should receive an acknowledgement within a few days. If you do not, send the
 
 ## Scope
 
-AqionWebStudio runs locally. The research service binds to `127.0.0.1:4174` and fetches website URLs you submit, through a local Firecrawl endpoint or direct HTML. Reports about those paths, project storage under `data/clients/`, and the ZIP export are in scope.
+Aqion WebRebuild AI runs locally. The research service binds to `127.0.0.1:4174` and fetches website URLs you submit, through a local Firecrawl endpoint or direct HTML. Reports about those paths, project storage under `data/clients/`, and the ZIP export are in scope.
 
 The optional Firecrawl and ScrapeGraphAI processes are separate software. Report vulnerabilities in those projects to their own maintainers.
 

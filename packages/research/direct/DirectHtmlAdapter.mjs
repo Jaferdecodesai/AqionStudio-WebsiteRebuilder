@@ -6,7 +6,7 @@ export class DirectHtmlAdapter {
     const parsed = new URL(url);
     if (!['http:', 'https:'].includes(parsed.protocol)) throw new Error('Only HTTP and HTTPS URLs are supported');
     if (['localhost', '127.0.0.1', '0.0.0.0', '::1'].includes(parsed.hostname)) throw new Error('Local network targets are not accepted as client sources');
-    const response = await fetch(parsed, { headers: { 'user-agent': 'AqionWebStudio/0.1 (+local research)' }, redirect: 'follow', signal: AbortSignal.timeout(14_000) });
+    const response = await fetch(parsed, { headers: { 'user-agent': 'AqionWebRebuildAI/0.1 (+local research)' }, redirect: 'follow', signal: AbortSignal.timeout(14_000) });
     if (!response.ok) throw new Error(`Website returned ${response.status}`);
     const html = await response.text();
     const title = clean(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '');

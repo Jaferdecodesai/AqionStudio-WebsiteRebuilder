@@ -1,12 +1,15 @@
 {
-  "name": "aqion-web-studio",
+  "name": "aqion-web-rebuild-ai",
   "version": "0.1.0",
   "description": "Local-first studio that researches a service business and builds a reviewable website from a client digital twin.",
   "author": "Mohammed Jafer <jaferm@aqionlabs.com> (https://aqionlabs.ai)",
-  "homepage": "https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder",
+  "homepage": "https://github.com/Jaferdecodesai/AqionWebRebuildAI",
+  "bugs": {
+    "url": "https://github.com/Jaferdecodesai/AqionWebRebuildAI/issues"
+  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Jaferdecodesai/AqionStudio-WebsiteRebuilder.git"
+    "url": "git+https://github.com/Jaferdecodesai/AqionWebRebuildAI.git"
   },
   "keywords": [
     "website-builder",

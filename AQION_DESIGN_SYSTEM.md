@@ -1,6 +1,6 @@
 # Aqion design system
 
-This document records the reusable frontend principles extracted from `AqionlabsAiRoboLite`. It describes the quality bar for AqionWebStudio; it is not a mandate to make client websites look like AqionLabs.
+This document records the reusable frontend principles extracted from `AqionlabsAiRoboLite`. It describes the quality bar for Aqion WebRebuild AI; it is not a mandate to make client websites look like AqionLabs.
 
 ## Typography
 
