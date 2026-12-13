@@ -1,6 +1,6 @@
 # AqionWebStudio
 
-[![License: to be added](https://img.shields.io/badge/license-to%20be%20added-lightgrey)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A local-first studio that turns what you know about a service business into a reviewable client profile and a preview website.
 
@@ -151,6 +151,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please read [CODE_OF_CONDUCT.md](CODE_OF
 
 ## License
 
-License: to be added.
+AqionWebStudio is released under the [MIT License](LICENSE). It is maintained by AqionLabs (https://aqionlabs.ai).
+
+Bundled third-party assets keep their own licenses (for example CC BY music credits, fonts). This repository does not ship audio. The studio loads DM Serif Display, Manrope, and Roboto Mono from Google Fonts, and those font licenses stay with their authors.
 
 Built by Mohammed Jafer at AqionLabs (https://aqionlabs.ai).
