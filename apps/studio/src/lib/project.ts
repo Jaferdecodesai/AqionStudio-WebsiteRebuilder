@@ -37,7 +37,7 @@ export function twinFromInput(input: ClientInput): DigitalTwin {
       facebook: input.facebook ? prov(input.facebook) : undefined,
     },
     sources: [
-      { type: 'user', status: 'verified', note: 'Entered in AqionWebStudio' },
+      { type: 'user', status: 'verified', note: 'Entered in Aqion WebRebuild AI' },
       ...(input.website ? [{ type: 'website' as const, url: input.website, status: 'queued' as const }] : []),
       ...(input.maps ? [{ type: 'maps' as const, url: input.maps, status: 'queued' as const }] : []),
     ],

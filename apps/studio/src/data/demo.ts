@@ -5,7 +5,7 @@ export const demoProject: Project = {
   createdAt: '2026-09-15T08:00:00.000Z', updatedAt: '2026-09-16T08:00:00.000Z', status: 'generated',
   input: {
     name: 'Northline Technical Services', industry: 'technical_services', country: 'United Arab Emirates', city: 'Dubai',
-    description: 'A clearly labelled sample workspace used to demonstrate the AqionWebStudio workflow. It does not represent a real company.',
+    description: 'A clearly labelled sample workspace used to demonstrate the Aqion WebRebuild AI workflow. It does not represent a real company.',
     targetCustomer: 'Commercial property teams', primaryCta: 'Request a site visit', phone: '+971 00 000 0000', whatsapp: '', email: 'demo@example.com',
     website: '', maps: '', instagram: '', linkedin: '', facebook: '', otherUrls: [],
   },

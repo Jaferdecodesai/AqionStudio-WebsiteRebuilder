@@ -1,4 +1,4 @@
-# AqionWebStudio design context
+# Aqion WebRebuild AI design context
 
 A local-first creative studio, not a generic admin dashboard. Use bone/paper surfaces, ink structure, editorial display type, mono evidence labels, generous whitespace and a restrained green/lime research signal. Project work is presented visually through previews rather than tables. Research provenance, missing facts and quality gates must be visible without dominating the experience.
 
